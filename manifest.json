@@ -1,0 +1,10 @@
+{
+  "name": "Fitness App",
+  "short_name": "Fitness",
+  "start_url": "/fitness-app-web/",
+  "scope": "/fitness-app-web/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [{ "src": "/fitness-app-web/apple-touch-icon.png", "sizes": "1024x1024", "type": "image/png" }]
+}
